@@ -34,7 +34,8 @@ Selected Work
             <!-- <em>Robotics: Science and Systems (RSS), 2025</em> -->
         </p>
         <p>
-            (Under review)
+            <a href="http://arxiv.org/abs/2512.05079">Paper</a>  
+            | <a href="https://contactgen3d.github.io/">Project</a>
         </p>
     </div>
 </div>
@@ -50,7 +51,8 @@ Selected Work
             <!-- <em>Robotics: Science and Systems (RSS), 2025</em> -->
         </p>
         <p>
-            (Under review)
+            <a href="https://arxiv.org/abs/2510.22984">Paper</a>  
+            | <a href="https://reductive-lie-neuron.github.io/">Project</a>
         </p>
     </div>
 </div>
