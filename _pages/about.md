@@ -10,18 +10,41 @@ redirect_from:
 
 Hello! 
 
-I am a robot vision researcher interested in building object-centric 3D representations as the foundation for robot perception, reasoning, and action. My work focuses on developing robust spatial understanding, such as geometry, pose, physical properties, and dynamics models, in visually challenging environments by incorporating data-driven 3D priors and real-world structures, such as symmetry and physics. My goal is to enable efficient and generalizable robot operation in cluttered environments.
+I develop spatial-physical intelligence for robots: building generalizable geometric and physical representations to serve as the foundation for robot perception,
+reasoning, and interaction. By integrating scalable learning paradigms and
+physics-grounded principles, my work recovers geometry, pose, motion, and contact
+interactions in cluttered environments. 
 
-My research explores two main strategies to turn learning-based *computer vision* into *robot vision*:
+<!-- I am a robot vision researcher interested in building object-centric 3D representations as the foundation for robot perception, reasoning, and action. My work focuses on developing robust spatial understanding, such as geometry, pose, physical properties, and dynamics models, in visually challenging environments by incorporating data-driven 3D priors and real-world structures, such as symmetry and physics. My goal is to enable efficient and generalizable robot operation in cluttered environments. -->
+
+<!-- My research explores two main strategies to turn learning-based *computer vision* into *robot vision*:
 - Leveraging symmetry as a strong prior for efficient and reliable world understanding. 
-- Test-time update of scene understanding through embodied interactions and physics-based reasoning. 
+- Test-time update of scene understanding through embodied interactions and physics-based reasoning.  -->
 
-I am currently a Postdoctoral Researcher at the GRASP Lab, University of Pennsylvania, advised by [Michael Posa](https://www.grasp.upenn.edu/people/michael-posa/), and an Assistant Research Scientist at the University of Michigan, advised by [Maani Ghaffari](https://name.engin.umich.edu/people/ghaffari-maani/). I received my Ph.D. in Mechanical Engineering from the University of Michigan, advised by [Huei Peng](https://huei.engin.umich.edu/) and Maani Ghaffari. 
+I am an Assistant Research Scientist at the University of Michigan, working with [Alan Papalia](https://alanpapalia.github.io/), and concurrently a Postdoctoral Researcher at the GRASP Lab, University of Pennsylvania, working with [Michael Posa](https://www.grasp.upenn.edu/people/michael-posa/). I received my Ph.D. in Mechanical Engineering from the University of Michigan, advised by [Huei Peng](https://huei.engin.umich.edu/) and [Maani Ghaffari](https://name.engin.umich.edu/people/ghaffari-maani/). 
 
 Please check out my [Google Scholar](https://scholar.google.com/citations?user=70CbUXwAAAAJ&hl=en) page for the full list of my publications. 
 
 Selected Work
 ======
+<div style="display: flex; align-items: center; margin-bottom: 20px;">
+    <div style="flex: 0 0 150px;">
+        <img src="..\images\thumbnails\trac3r_thumb_vertical_y0_e45_fit.png" alt="Vysics Thumbnail" style="width: 150px; height: auto;">
+    </div>
+    <div style="flex: 1; padding-left: 20px;">
+        <h3>Trac3R: Pose-Grounded 3D Object Generative Reconstruction via Point Tracing</h3>
+        <p>
+            <strong>Minghan Zhu</strong>, Michael Posa<br>
+            <!-- <em>IEEE/RSJ International Conference on Intelligent Robots (IROS), 2026</em> -->
+        </p>
+        <p>
+            <!-- <a href="http://arxiv.org/abs/2512.05079">Paper</a>   -->
+            <!-- |  -->
+            <a href="https://trac3r-project.github.io/">Project</a>
+        </p>
+    </div>
+</div>
+
 <div style="display: flex; align-items: center; margin-bottom: 20px;">
     <div style="flex: 0 0 150px;">
         <img src="..\images\thumbnails\obj_3dgen.png" alt="Vysics Thumbnail" style="width: 150px; height: auto;">
@@ -30,8 +53,8 @@ Selected Work
         <h3>Object Reconstruction under Occlusion with Generative Priors and
  Contact-induced Constraints</h3>
         <p>
-            <strong>Minghan Zhu</strong>, Zhiyi Wang, Qihang Sun, Maani Ghaffari, Michael Posa<br>
-            <!-- <em>Robotics: Science and Systems (RSS), 2025</em> -->
+            <strong>Minghan Zhu*</strong>, Zhiyi Wang*, Qihang Sun, Maani Ghaffari, Michael Posa<br>
+            <em>IEEE/RSJ International Conference on Intelligent Robots (IROS), 2026</em>
         </p>
         <p>
             <a href="http://arxiv.org/abs/2512.05079">Paper</a>  
@@ -48,7 +71,7 @@ Selected Work
         <h3>Equivariant Neural Networks for General Linear Symmetries on Lie Algebras</h3>
         <p>
             Chankyo Kim, Sicheng Zhao, <strong>Minghan Zhu</strong>, Tzu-Yuan Lin, Maani Ghaffari<br>
-            <!-- <em>Robotics: Science and Systems (RSS), 2025</em> -->
+            <em>International Conference on Machine Learning (ICML), 2026</em>
         </p>
         <p>
             <a href="https://arxiv.org/abs/2510.22984">Paper</a>  
