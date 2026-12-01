@@ -280,6 +280,7 @@ DEPENDENCIES
   jekyll-feed
   jekyll-sitemap
   tzinfo-data
+  webrick (>= 1.8)
 
 BUNDLED WITH
-   2.5.21
+  4.1.1

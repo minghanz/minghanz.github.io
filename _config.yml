@@ -134,7 +134,10 @@ exclude:
   - Gemfile
   - Gruntfile.js
   - LICENSE
+  - LOCAL-SETUP.md
   - README
+  - serve.cmd
+  - serve.sh
   - Rakefile
   - assets/js/_main.js
   - assets/js/plugins
