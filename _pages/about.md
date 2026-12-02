@@ -38,8 +38,8 @@ Selected Work
             <!-- <em>IEEE/RSJ International Conference on Intelligent Robots (IROS), 2026</em> -->
         </p>
         <p>
-            <!-- <a href="http://arxiv.org/abs/2512.05079">Paper</a>   -->
-            <!-- |  -->
+            <a href="https://arxiv.org/abs/2611.39800">Paper</a>  
+            | 
             <a href="https://trac3r-project.github.io/">Project</a>
         </p>
     </div>
